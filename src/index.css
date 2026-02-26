@@ -1,0 +1,13 @@
+.users{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+}
+.card>p{
+  text-align: center;
+  font-size: 20px;
+  color: blue;
+}
+.card{
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
